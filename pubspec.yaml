@@ -1,0 +1,39 @@
+# Nama proyek Flutter
+name: bmr_calculator
+
+# Deskripsi singkat proyek
+# (bisa diubah untuk mencerminkan fungsi aplikasi, misalnya "A BMR Calculator Flutter project.")
+description: A BMI Calculator Flutter project.
+
+# Menandakan proyek ini tidak akan dipublikasikan ke pub.dev (karena nilai 'none')
+publish_to: 'none'
+
+# Versi aplikasi dalam format: versi_build (misalnya 1.0.0+1)
+version: 1.0.0+1
+
+# Versi SDK Dart yang digunakan — harus sesuai dengan versi Flutter SDK yang terpasang
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Artinya aplikasi ini memerlukan Dart versi minimal 3.0.0 dan kurang dari 4.0.0
+
+dependencies:
+  # Paket utama Flutter
+  flutter:
+    sdk: flutter
+
+  # Paket ikon Font Awesome — digunakan untuk menampilkan ikon bergaya modern
+  font_awesome_flutter: ^10.6.0
+
+  # Paket ikon gaya iOS (Cupertino Icons)
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  # Paket untuk melakukan pengujian widget di Flutter
+  flutter_test:
+    sdk: flutter
+
+  # Paket berisi aturan dan saran penulisan kode (linting)
+  flutter_lints: ^2.0.0
+
+flutter:
+  # Mengaktifkan penggunaan ikon dan desain Material (Android style)
+  uses-material-design: true
